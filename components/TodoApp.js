@@ -17,9 +17,10 @@ export default function TodoApp() {
     saveTodos(todos)
   }, [todos])
 
-  function handleAdd(text) {
-    setTodos(addTodo(todos, text))
+  function handleAdd(text, options) {
+  setTodos(addTodo(todos, text, options))
   }
+
 
   function handleToggle(id) {
     setTodos(toggleTodo(todos, id))
